@@ -1,0 +1,17 @@
+[package]
+name = "rlpenc-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Sora K."]
+description = "RLP encoder for nested byte arrays with a small command line front end"
+license = "MIT"
+
+[lib]
+name = "rlpenc"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rlpenc"
+path = "src/main.rs"
+
+[dependencies]
