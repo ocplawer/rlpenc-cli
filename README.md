@@ -12,6 +12,7 @@ cargo run --quiet -- 0x01,[0x02,0x03]
 ```
 
 A single top level item is encoded on its own, while several items are wrapped
-in a list.
+in a list. Built in vectors are reachable with `--preset cat`, and `--presets`
+lists the available names.
 
 Run the tests with `cargo test`.
